@@ -1,4 +1,2 @@
-Welcome to the course-dprep wiki!
+Notes on revising the course for the next edition (Feb/March 2022)
 
-
-Steps to revise the course
